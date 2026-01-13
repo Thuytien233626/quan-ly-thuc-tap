@@ -1,0 +1,95 @@
+## ===============================
+## .NET / Visual Studio
+## ===============================
+
+# Build results
+bin/
+obj/
+out/
+
+# Visual Studio cache
+.vs/
+.vscode/
+*.user
+*.userosscache
+*.suo
+*.sln.docstates
+
+# Rider / JetBrains
+.idea/
+*.sln.iml
+
+# Mono / Xamarin
+*.pidb
+*.svclog
+*.pdb
+
+# =================================
+# .NET Core specific
+# =================================
+
+# Publish output
+**/publish/
+**/Publish/
+
+# EF Core
+Migrations/*.cs
+!Migrations/*Initial*.cs
+
+# ASP.NET Core
+appsettings.Development.json
+appsettings.Staging.json
+appsettings.Production.json
+
+# Secrets
+secrets.json
+*.secrets.json
+
+# =================================
+# Logs & temp
+# =================================
+logs/
+*.log
+*.tmp
+*.temp
+
+# =================================
+# OS files
+# =================================
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+
+# Linux
+*~
+
+# =================================
+# Packages
+# =================================
+packages/
+*.nupkg
+*.snupkg
+
+
+# =================================
+# Test results
+# =================================
+TestResults/
+coverage/
+*.coverage
+*.coveragexml
+
+# =================================
+# Docker
+# =================================
+docker-compose.override.yml
+
+# =================================
+# Others
+# =================================
+.env
+.env.*
